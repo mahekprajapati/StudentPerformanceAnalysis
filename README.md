@@ -6,3 +6,6 @@ This project manages student performance data.
 - Student details
 - Marks management
 - Performance tracking
+
+## Project Status
+Student performance data has been added successfully.
